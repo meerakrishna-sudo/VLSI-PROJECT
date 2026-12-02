@@ -1,0 +1,23 @@
+[*] GTKWave save file - tb_simd_adder8 (SIMD 8-bit adder, combinational)
+[dumpfile] "sim/tb_simd_adder8.vcd"
+[timestart] 2621420000
+[size] 1400 600
+@200
+-INPUTS
+@22
+tb_simd_adder8.a[7:0]
+tb_simd_adder8.b[7:0]
+@28
+tb_simd_adder8.cin
+tb_simd_adder8.simd_mode
+@200
+-INTER-BLOCK CARRY
+@28
+tb_simd_adder8.dut.cout_lo
+tb_simd_adder8.dut.c4_gated
+@200
+-OUTPUTS
+@22
+tb_simd_adder8.sum[7:0]
+@28
+tb_simd_adder8.cout

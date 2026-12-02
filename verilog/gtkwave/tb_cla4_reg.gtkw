@@ -1,0 +1,26 @@
+[*] GTKWave save file - tb_cla4_reg (registered CLA, Fig. 1(i))
+[dumpfile] "sim/tb_cla4_reg.vcd"
+[timestart] 0
+[size] 1400 600
+@28
+tb_cla4_reg.clk
+@200
+-INPUTS (change on falling edge)
+@22
+tb_cla4_reg.a[3:0]
+tb_cla4_reg.b[3:0]
+@28
+tb_cla4_reg.cin
+@200
+-AFTER INPUT FFs (edge N)
+@22
+tb_cla4_reg.dut.a_q[3:0]
+tb_cla4_reg.dut.b_q[3:0]
+@28
+tb_cla4_reg.dut.cin_q
+@200
+-OUTPUTS (edge N+1)
+@22
+tb_cla4_reg.sum[3:0]
+@28
+tb_cla4_reg.cout

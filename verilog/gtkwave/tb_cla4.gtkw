@@ -1,0 +1,23 @@
+[*] GTKWave save file - tb_cla4 (4-bit CLA, combinational)
+[dumpfile] "sim/tb_cla4.vcd"
+[timestart] 5100000
+[size] 1400 600
+@200
+-INPUTS
+@22
+tb_cla4.a[3:0]
+tb_cla4.b[3:0]
+@28
+tb_cla4.cin
+@200
+-INTERNAL (P/G and carries)
+@22
+tb_cla4.dut.p[3:0]
+tb_cla4.dut.g[3:0]
+tb_cla4.dut.c[4:1]
+@200
+-OUTPUTS
+@22
+tb_cla4.sum[3:0]
+@28
+tb_cla4.cout
